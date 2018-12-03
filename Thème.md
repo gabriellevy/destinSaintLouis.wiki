@@ -1,0 +1,1 @@
+Le thème principal de l'histoire est le moyen-âge catholique. Toutes les images et la plupart des choix devront tourner autour de cela.
