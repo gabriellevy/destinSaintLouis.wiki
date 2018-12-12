@@ -1,0 +1,3 @@
+Événements législatifs généraux
+Ces événements peuvent survenir n'importe quand durant la partie à partir du moment où Louis est roi.
+[Gestion de la prostitution](Gestion-de-la-prostitution)
