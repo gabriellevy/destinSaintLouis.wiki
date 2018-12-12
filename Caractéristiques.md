@@ -10,6 +10,9 @@ Le chiffre lui-même n'est jamais affiché au jouer. Il ne voit que des "tranche
 
 ### Richesse
 
+### Revenu
+Change la richesse chaque année de Revenu/10
+
 ### Relations avec les différentes strates de la population
 - peuple
 - noblesse
