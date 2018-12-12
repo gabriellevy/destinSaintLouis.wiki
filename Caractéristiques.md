@@ -1,1 +1,24 @@
-Piété
+## Caractéristiques comprises entre -1000 et +1000
+Le chiffre lui-même n'est jamais affiché au jouer. Il ne voit que des "tranches" avec un intitulé.
+
+### Piété
+= moralité chrétienne
+-1000 à -700 : hérétique. Maudit, détesté du peuple et probablement excommunié
+
+
++700 à +1000 : saint vivant
+
+### Richesse
+
+### Relations avec les différentes strates de la population
+- peuple
+- noblesse
+- écclésiarchie
+
+### Ordre public parmi les différentes strates de la population
+Indépendant du fait qu'ils nous aiment ou pas.
+- peuple
+- noblesse
+- écclésiarchie
+
+
