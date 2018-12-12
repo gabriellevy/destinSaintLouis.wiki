@@ -24,4 +24,5 @@ Indépendant du fait qu'ils nous aiment ou pas.
 - noblesse
 - écclésiarchie
 
-
+### Moralité chrétienne du royaume
+exemplarité du respect dans valeurs e l'église dans le royaume
