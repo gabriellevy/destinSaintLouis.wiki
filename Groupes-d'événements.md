@@ -4,4 +4,4 @@ Ces événements peuvent survenir n'importe quand durant la partie à partir du 
 [Gestion de la prostitution](Gestion-de-la-prostitution)
 
 ## événements symboliques réguliers
-[Choix](gardedhonneur)d'honneur
+[Choix de la garde](gardedhonneur)d'honneur
