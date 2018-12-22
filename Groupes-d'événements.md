@@ -4,9 +4,9 @@ Ces événements peuvent survenir n'importe quand durant la partie à partir du 
 ## Introduction
 Ce qui se passe avant que Louis ne devienne roi.
 
-[Couronnement](Couronnement)
-
 [Généalogie](Généalogie)
+
+[Couronnement](Couronnement)
 
 ## Divers
 
