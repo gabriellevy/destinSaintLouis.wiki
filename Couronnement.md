@@ -3,4 +3,5 @@ Avant et pendant que Louis devienne roi on va faire connaissance avec plusieurs 
 Le lendemain du couronnement a lieu le premier conseil où ils sont tous présents. À la fin (ou pendant) on va en favoriser un. Ce sera un des plus importants choix du jeu car il sera notre conseiller le plus proche et son point de vue influera énormément sur les options suivantes.
 
 Liste des personnages : 
+
 **Blanche de Castille :** ce personnage est évidemment très important et sera présent durant toute l'aventure à peu de chose près de toute façon. Mais en faire ou non la première personne aura un grand effet. Elle est par exemple anti féodal et très pieuse. Historiquement parlant on peut dire que c'est elle que Louis choisit.
