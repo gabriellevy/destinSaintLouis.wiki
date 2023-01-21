@@ -1,0 +1,1 @@
+Le jeu peut continuer (en accéléré) pour qu'on voit ce que devient le royaume après la mort de Louis IX, et surtout voir si il est canonisé en 1297.
