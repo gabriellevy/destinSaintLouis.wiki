@@ -2,7 +2,7 @@ Le but final du jeu est de remplir les conditions suivantes :
  - avoir un niveau de piété de +800
  - avoir un niveau de notoriété de +800
  - faire que les frontières de la France s'élargissent
-Si ces conditions sont réunies (elles doivent être visibles dans l'interface en permanence), alors Louis IX est canonisé et déclaré grand roi de France. Saint Louis est déclaré.
+Si ces conditions sont réunies (elles doivent être visibles dans l'interface en permanence), alors Louis IX est canonisé et devient Saint Louis peu après sa mort.
 
 # Succès de titres
 
