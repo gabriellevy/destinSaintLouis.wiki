@@ -4,6 +4,7 @@
 
 
 
+* 1225 : début du jeu quand Louis a 11 ans.
 
 * 1226 avènement
 
