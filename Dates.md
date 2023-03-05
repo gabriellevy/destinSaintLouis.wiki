@@ -1,6 +1,6 @@
 * 1214 : naissance à Poissy
 
-
+* 1223 : mort de son grand-père Philippe Auguste
 
 
 
