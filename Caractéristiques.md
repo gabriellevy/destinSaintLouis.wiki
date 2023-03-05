@@ -1,10 +1,12 @@
 ## Caractéristiques comprises entre -1000 et +1000
 Le chiffre lui-même n'est jamais affiché au jouer. Il ne voit que des "tranches" avec un intitulé.
 
-### Piété
+### Personnalité
+ * **Piété**
 = moralité chrétienne
 -1000 à -700 : hérétique. Maudit, détesté du peuple et probablement excommunié
-
+* **diplomatie**
+* **agressivité**
 
 +700 à +1000 : saint vivant
 
