@@ -13,3 +13,5 @@ Livre dont on est le héros et qui suit la vie de Saint Louis, autant que possib
 [Caractéristiques](Caractéristiques)
 
 [Liste de tous les événements](Groupes-d'événements)
+
+[Bibliographie](Bibliographie)
