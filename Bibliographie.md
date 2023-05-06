@@ -1,2 +1,2 @@
-* Louis IX le roi saint, de Gérard Sivéry
+* Louis IX le roi saint, de Gérard Sivéry (p40)
 
